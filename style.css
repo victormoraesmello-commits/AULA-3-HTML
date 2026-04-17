@@ -1,0 +1,40 @@
+.base{
+    text-align: center;
+    color: aliceblue;
+    background-color: rgb(155, 185, 93);
+}
+
+.titulo{
+    background-color: rgb(56, 70, 31);
+    border-radius: 20px;
+    color: aliceblue;
+}
+
+.nome{
+    background-color: rgb(56, 70, 31);
+    border-radius: 20px;
+}
+
+.sub{
+    background-color: rgb(56, 70, 31);
+    border-radius: 20px;
+}
+
+.ul{
+    text-align: left;
+    background-color: darkolivegreen;
+    border-radius: 20px;
+}
+
+.ol{
+    text-align: left;
+    background-color: darkolivegreen;
+    border-radius: 20px;
+}
+
+.img{
+    width: 200px;
+    border-radius: 20px;
+    max-width: 100%;
+    height: auto;
+}
